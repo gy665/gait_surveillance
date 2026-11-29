@@ -1,0 +1,10 @@
+video_name,session,person_id,action,angle,distance_m,start_sec,end_sec
+S1_P1_walk_back_3m.mp4,1,Person_1,walk,back,3,0.0,9.97
+S1_P1_walk_front_3m.mp4,1,Person_1,walk,front,3,0.0,16.17
+S1_P2_walk_front_3m.mp4,1,Person_2,walk,front,3,0.0,8.0
+S2_P1_walk_back_3m.mp4,2,Person_1,walk,back,3,0.0,16.37
+S2_P2_sit_back_3m.mp4,2,Person_2,sit,back,3,0.0,16.87
+S2_P2_walk_front_3m.mp4,2,Person_2,walk,front,3,0.0,8.0
+S3_P1_walk_back_3m.mp4,3,Person_1,walk,back,3,0.0,14.5
+S3_P2_walk_front_3m.mp4,3,Person_2,walk,front,3,0.0,12.23
+S3_P2_walk_side_8m.mp4,3,Person_2,walk,side,8,0.0,12.33

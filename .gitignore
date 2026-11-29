@@ -1,0 +1,23 @@
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large media & extracted arrays (keep locally / on Kaggle)
+data/raw_videos/
+data/keypoints/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.npz
+*.zip
+
+# Pretrained YOLO / RF-DETR weights (auto-downloaded)
+yolov8*.pt
+yolo*.pt
+rf-detr*.pth
+*.task
